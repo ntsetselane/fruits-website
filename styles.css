@@ -1,0 +1,131 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-style: normal;
+    font: 1em sans-serif;
+    
+}
+.navbar{
+     background-color: #eb9a3d;
+     text-align: center;
+     width: 100%;
+     margin-top: 0;
+     position: fixed;
+     top: 0;
+
+}
+.navbar a{
+       text-decoration: none;
+       color: #000;
+       font-size: 16px;
+      
+
+}
+.navbar li{
+    margin-left: 20px;
+    display: inline;
+    
+}
+section{
+    height: 100vh;
+}
+#home{
+    background-color: blanchedalmond;
+    background-image: url("Variety-fruits-vegetables.webp");
+}
+#menu{
+    background-color: brown;
+    
+}
+#about{
+    background-color: cornflowerblue;
+}
+#contact{
+    background-color: darkgreen;
+}
+h1{
+    text-align: center;
+    color: white;
+    padding-top: 200px;
+    font-weight: bolder;
+    font-size: 50px;
+    text-decoration: black;
+}
+#sentence{
+    text-align: center;
+    color: white;
+}
+.btn{
+    display: block;
+    margin: 20px auto;
+    background-color: tomato;
+    color: white;
+    padding: 16px 40px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+h2{
+    text-align: left;
+    color: white;
+    padding-top: 200px;
+    font-weight: bolder;
+    font-size: 30px;
+    text-decoration: black;
+    padding-left: 100px;
+    
+}
+#paragraph{
+    padding-left: 100px;
+    color: white;
+}
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 20px;
+    max-width: 2000px;
+    margin: 10px;
+    padding-top: 10%;
+    padding-bottom: 10%;
+  }
+  
+  .menu-item {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+  }
+  
+  .menu-item:hover {
+    transform: translateY(-5px);
+  }
+  
+  .menu-item img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+  
+  .menu-item h3 {
+    margin: 10px 0 5px;
+    font-size: 16px;
+  }
+  
+  .price {
+    color: #2e7d32;
+    font-weight: bold;
+  }
+h3{
+    color: #2e7d32;
+    text-align: center;
+    margin-top: 5%;
+}
+#para{
+    text-align: center;
+    color: #2e7d32;
+    font-size: 40px;
+    font-weight: bold;
+}
